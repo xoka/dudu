@@ -1,0 +1,7 @@
+bin/
+custom-gcl
+custom-gcl.exe
+golangci-lint-dudu
+golangci-lint-dudu.exe
+.gocache/
+.gomodcache/

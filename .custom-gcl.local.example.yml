@@ -1,0 +1,7 @@
+version: v2.12.2
+name: golangci-lint-dudu
+destination: ./bin
+
+plugins:
+  - module: github.com/xoka/dudu
+    path: .

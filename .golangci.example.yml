@@ -1,0 +1,19 @@
+version: "2"
+
+linters:
+  default: none
+  enable:
+    - dudu
+  settings:
+    custom:
+      dudu:
+        type: module
+        description: Reports structured TODO markers left for agent follow-up.
+        settings:
+          mode: structured
+          case-sensitive: true
+          min-content-length: 1
+          required-terms:
+            - "summary:"
+            - "reason:"
+            - "fix:"
