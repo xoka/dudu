@@ -1,3 +1,5 @@
+
+
 # dudu
 
 `dudu` is a `golangci-lint` v2 module plugin that reports deferred-work markers written as `TODO(...)`.
@@ -8,7 +10,7 @@ It is designed for codebases where AI agents must not hide unfinished work behin
 
 - Finds `TODO(...)` comments anywhere in Go source comments, not only on functions or declarations.
 - Surfaces the marker body in the diagnostic message, so agents can read the summary directly from lint output.
-- Can switch to strict discovery mode and report every `TODO`, including `TODO:`, `todo`, or malformed markers.
+- Can switch to `all` mode and report every `TODO` token, including `TODO:` and malformed markers.
 - Lets teams require metadata terms such as `summary:`, `reason:`, and `fix:`.
 - Works with `golangci-lint` v2 through the supported Module Plugin System.
 
